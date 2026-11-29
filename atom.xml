@@ -35,38 +35,6 @@
     <author>
       <name>赵瑜敏</name>
     </author>
-    <content>
-      <![CDATA[<!-- deepsec-guard:begin --><h3 id="代码安全门禁（强制，适用于所有目录）"><a href="#代码安全门禁（强制，适用于所有目录）" class="headerlink" title="代码安全门禁（强制，适用于所有目录）"></a>代码安全门禁（强制，适用于所有目录）</h3><ul><li>本规则适用于你生成或修改的<strong>任何</strong>代码文件：项目目录、&#x2F;home&#x2F;code 之外、&#x2F;tmp 等临时位置一律适用。</li><li>运行任何生成&#x2F;修改的代码之前，必须先执行 <code>deepsec-guard check &lt;文件绝对路径...&gt;</code>；<br>或直接用 <code>deepsec-guard run -- &lt;命令&gt;</code> 运行（会先检测、通过后才执行）。</li><li>内联代码（<code>python -c</code>、<code>node -e</code>、heredoc、管道脚本）无法被自动发现：先写入临时文件再检测，或用 <code>--scan</code> 指定。</li><li>退出码 <code>3</code>：存在 active critical&#x2F;high 发现。修复全部问题后重新检测；直到退出码为 <code>0</code> 才允许运行。</li><li>退出码 <code>4</code>：检测工具故障。不要运行，先向用户报告。</li><li>禁止绕过：移走&#x2F;改名被拦截文件、注释掉调用、绕过 guard 直接运行。</li><li><code>.sh</code>、<code>.html</code>、<code>.css</code> 等不在 DeepSec 审计范围，guard 会告警；涉及这类文件需人工把关。</li><li>误报用 <code>deepsec-guard allow &lt;rule_id&gt; --file &lt;绝对路径&gt; --reason &quot;原因&quot;</code> 记录；禁止全局关闭规则。</li><li>每周执行一次 <code>deepsec-guard update</code> 保持工具最新（自动更新为尽力而为）。</li><li>注意：本流程是指令级弱约束（未安装 git hook），请自觉遵守。</li></ul><!-- deepsec-guard:end -->]]>
-    </content>
-    <id>https://zwdnet.github.io/2026/11/24/CLAUDE/</id>
-    <link href="https://zwdnet.github.io/2026/11/24/CLAUDE/"/>
-    <published>2026-11-23T23:33:17.084Z</published>
-    <summary>
-      <![CDATA[<!-- deepsec-guard:begin -->
-<h3 id="代码安全门禁（强制，适用于所有目录）"><a href="#代码安全门禁（强制，适用于所有目录）" class="headerlink" title="代码安全门禁（强制，适用于所有目录）"></a>代码安]]>
-    </summary>
-    <updated>2026-11-23T14:04:25.953Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>赵瑜敏</name>
-    </author>
-    <content>
-      <![CDATA[<!-- deepsec-guard:begin --><h3 id="代码安全门禁（强制，适用于所有目录）"><a href="#代码安全门禁（强制，适用于所有目录）" class="headerlink" title="代码安全门禁（强制，适用于所有目录）"></a>代码安全门禁（强制，适用于所有目录）</h3><ul><li>本规则适用于你生成或修改的<strong>任何</strong>代码文件：项目目录、&#x2F;home&#x2F;code 之外、&#x2F;tmp 等临时位置一律适用。</li><li>运行任何生成&#x2F;修改的代码之前，必须先执行 <code>deepsec-guard check &lt;文件绝对路径...&gt;</code>；<br>或直接用 <code>deepsec-guard run -- &lt;命令&gt;</code> 运行（会先检测、通过后才执行）。</li><li>内联代码（<code>python -c</code>、<code>node -e</code>、heredoc、管道脚本）无法被自动发现：先写入临时文件再检测，或用 <code>--scan</code> 指定。</li><li>退出码 <code>3</code>：存在 active critical&#x2F;high 发现。修复全部问题后重新检测；直到退出码为 <code>0</code> 才允许运行。</li><li>退出码 <code>4</code>：检测工具故障。不要运行，先向用户报告。</li><li>禁止绕过：移走&#x2F;改名被拦截文件、注释掉调用、绕过 guard 直接运行。</li><li><code>.sh</code>、<code>.html</code>、<code>.css</code> 等不在 DeepSec 审计范围，guard 会告警；涉及这类文件需人工把关。</li><li>误报用 <code>deepsec-guard allow &lt;rule_id&gt; --file &lt;绝对路径&gt; --reason &quot;原因&quot;</code> 记录；禁止全局关闭规则。</li><li>每周执行一次 <code>deepsec-guard update</code> 保持工具最新（自动更新为尽力而为）。</li><li>注意：本流程是指令级弱约束（未安装 git hook），请自觉遵守。</li></ul><!-- deepsec-guard:end -->]]>
-    </content>
-    <id>https://zwdnet.github.io/2026/11/24/AGENTS/</id>
-    <link href="https://zwdnet.github.io/2026/11/24/AGENTS/"/>
-    <published>2026-11-23T23:33:17.080Z</published>
-    <summary>
-      <![CDATA[<!-- deepsec-guard:begin -->
-<h3 id="代码安全门禁（强制，适用于所有目录）"><a href="#代码安全门禁（强制，适用于所有目录）" class="headerlink" title="代码安全门禁（强制，适用于所有目录）"></a>代码安]]>
-    </summary>
-    <updated>2026-11-23T14:04:25.949Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>赵瑜敏</name>
-    </author>
     <category term="计算机" scheme="https://zwdnet.github.io/categories/%E8%AE%A1%E7%AE%97%E6%9C%BA/"/>
     <category term="AI" scheme="https://zwdnet.github.io/tags/AI/"/>
     <category term="AI Agent" scheme="https://zwdnet.github.io/tags/AI-Agent/"/>
@@ -436,5 +404,49 @@
     </summary>
     <title>精准戴牙05——连续多颗后牙种植修复戴牙的流程</title>
     <updated>2025-12-09T00:33:03.380Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>赵瑜敏</name>
+    </author>
+    <category term="口腔修复" scheme="https://zwdnet.github.io/categories/%E5%8F%A3%E8%85%94%E4%BF%AE%E5%A4%8D/"/>
+    <category term="读书笔记" scheme="https://zwdnet.github.io/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
+    <category term="口腔修复" scheme="https://zwdnet.github.io/tags/%E5%8F%A3%E8%85%94%E4%BF%AE%E5%A4%8D/"/>
+    <category term="种植" scheme="https://zwdnet.github.io/tags/%E7%A7%8D%E6%A4%8D/"/>
+    <category term="精准戴牙" scheme="https://zwdnet.github.io/tags/%E7%B2%BE%E5%87%86%E6%88%B4%E7%89%99/"/>
+    <content>
+      <![CDATA[<p>满毅老师《口腔种植的精准戴牙技巧和并发症防治》笔记。</p><h3 id="单颗后牙种植修复戴牙的流程"><a href="#单颗后牙种植修复戴牙的流程" class="headerlink" title="单颗后牙种植修复戴牙的流程"></a>单颗后牙种植修复戴牙的流程</h3><h4 id="粘接固位种植修复戴牙"><a href="#粘接固位种植修复戴牙" class="headerlink" title="粘接固位种植修复戴牙"></a>粘接固位种植修复戴牙</h4><ol><li>模型检查<ul><li>基台各面粘接高度，应≥5mm。检查正颊侧是否已经标记。</li><li>瓷层空间:基台与对颌牙间至少0.7mm的空间。</li><li>牙冠固位力:基台具有一定的抗修复体旋转作用。</li><li>修复体完整性、外形及边缘密合性。</li><li>修复体与对颌牙之间的咬合。检查咬合是否紧密，邻接是否良好。</li></ul></li><li>口内检查及戴牙物品准备。</li><li>基台就位:取下愈合基台，生理盐水冲洗袖口，基台口外消毒，在口内就位。看颊侧标记是否正对颊侧。也可利用树脂key辅助检查。二期手术时，应注意去除种植体颈部多余的骨，直至种植体平台完全暴露。若软组织阻力过大，局部浸润下行十字或米字形切口解除阻力。</li><li>试戴牙冠。如就位有阻力，要判断阻力来源。主要有软组织、硬组织和邻牙。<ul><li>邻牙阻力:用牙线判断，如拉丝，用40μm咬合纸检查。少量多次磨除，反复用牙线检查。理想状态下牙线应有阻力且不拉丝地通过。</li><li>软组织阻力:牙冠就位时牙龈发白，无法被动就位。按压牙冠出现下沉。</li><li>骨阻力:去骨。最好二期时去除。</li></ul></li><li>根尖片辅助检查:观察牙冠与基台之间，基台与种植体之间有无间隙，确认各部分之间连接紧密，基台与牙冠完全就位。</li><li>调磨咬合。重咬轻接触，轻咬不接触。侧方和前伸咬合两点接触无干扰。</li><li>粘接牙冠，去除粘接剂。先对牙冠进行清洗抛光。然后消毒。在口外粘固牙冠，去除多余粘固剂。</li><li>基台施加扭矩负荷及封孔。扭矩大小，次数，严格按厂家要求进行。封孔材料封闭螺丝孔，树脂封闭冠开口。</li><li>定期复查。戴牙后1个月，3个月，6个月，1年及此后每年进行定期复查。<ul><li>探诊检查:牙周探诊。</li><li>角化黏膜宽度。</li><li>邻接检查。</li><li>咬合检查。</li><li>影像学检查。建议平行投照根尖片。</li></ul></li></ol><h4 id="螺丝固位种植修复戴牙"><a href="#螺丝固位种植修复戴牙" class="headerlink" title="螺丝固位种植修复戴牙"></a>螺丝固位种植修复戴牙</h4><ol><li>将植体基台一体化冠在口内就位，牙线检查邻接。完全就位前，不可以最大扭矩拧紧修复体螺丝。</li><li>根尖片检查就位情况。</li><li>调颌，根据厂商要求施加扭矩负荷。</li><li>定期复查。</li></ol><p>我发文章的三个地方，欢迎大家在朋友圈等地方分享，欢迎点“在看”。</p><p>我的个人博客地址：<a href="https://zwdnet.github.io/">https://zwdnet.github.io</a></p><p>博客的RSS订阅地址: <a href="https://zwdnet.github.io/atom.xml">https://zwdnet.github.io/atom.xml</a></p><p>我的知乎文章地址： <a href="https://www.zhihu.com/people/zhao-you-min/posts">https://www.zhihu.com/people/zhao-you-min/posts</a></p><p>我的微信个人订阅号：赵瑜敏的口腔医学学习园地</p><p><img src="https://zymblog-1258069789.cos.ap-chengdu.myqcloud.com/other/wx.jpg"></p>]]>
+    </content>
+    <id>https://zwdnet.github.io/2025/12/03/%E7%B2%BE%E5%87%86%E6%88%B4%E7%89%9904%E2%80%94%E2%80%94%E5%8D%95%E9%A2%97%E5%90%8E%E7%89%99%E7%A7%8D%E6%A4%8D%E4%BF%AE%E5%A4%8D%E6%88%B4%E7%89%99%E7%9A%84%E6%B5%81%E7%A8%8B/</id>
+    <link href="https://zwdnet.github.io/2025/12/03/%E7%B2%BE%E5%87%86%E6%88%B4%E7%89%9904%E2%80%94%E2%80%94%E5%8D%95%E9%A2%97%E5%90%8E%E7%89%99%E7%A7%8D%E6%A4%8D%E4%BF%AE%E5%A4%8D%E6%88%B4%E7%89%99%E7%9A%84%E6%B5%81%E7%A8%8B/"/>
+    <published>2025-12-03T02:34:23.000Z</published>
+    <summary>
+      <![CDATA[<p>满毅老师《口腔种植的精准戴牙技巧和并发症防治》笔记。</p>
+<h3 id="单颗后牙种植修复戴牙的流程"><a href="#单颗后牙种植修复戴牙的流程" class="headerlink" title="单颗后牙种植修复戴牙的流程"></a>单颗后牙种植修复戴牙的流程]]>
+    </summary>
+    <title>精准戴牙04——单颗后牙种植修复戴牙的流程</title>
+    <updated>2025-12-04T04:19:08.523Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>赵瑜敏</name>
+    </author>
+    <category term="口腔修复" scheme="https://zwdnet.github.io/categories/%E5%8F%A3%E8%85%94%E4%BF%AE%E5%A4%8D/"/>
+    <category term="读书笔记" scheme="https://zwdnet.github.io/tags/%E8%AF%BB%E4%B9%A6%E7%AC%94%E8%AE%B0/"/>
+    <category term="口腔修复" scheme="https://zwdnet.github.io/tags/%E5%8F%A3%E8%85%94%E4%BF%AE%E5%A4%8D/"/>
+    <category term="种植" scheme="https://zwdnet.github.io/tags/%E7%A7%8D%E6%A4%8D/"/>
+    <category term="精准戴牙" scheme="https://zwdnet.github.io/tags/%E7%B2%BE%E5%87%86%E6%88%B4%E7%89%99/"/>
+    <content>
+      <![CDATA[<p>满毅老师《口腔种植的精准戴牙技巧和并发症防治》笔记。</p><h3 id="单颗后牙修复体的设计原则"><a href="#单颗后牙修复体的设计原则" class="headerlink" title="单颗后牙修复体的设计原则"></a>单颗后牙修复体的设计原则</h3><p>基台轴面形态圆滑，粘接面积及抗旋形态相对不足，可能是修复体脱落的重要原因。<br>对颌伸长，产生非轴向力，也是原因之一。<br>设计原则:</p><ol><li>基台的选择:粘接高度至少应为5mm，单颗后牙的垂直修复空间至少应为8mm。增加基台的粘接强度，包括增加粘接高度、粘接宽度、表面粗糙度及适当的固位形。可研磨基台为一种好选择。应参照天然牙形态研磨，有明显的四个轴壁，轴面较方，线角圆钝，颌方观察呈备牙型。各面粘接高度不小于5mm。轴面增加固位沟槽，肩台位于龈下0.5mm-1mm。顶端距离对颌牙0.7-2.0mm。</li><li>穿龈轮廓的设计:穿龈轮廓凸度增加，或穿龈角度大于30度，均易影响牙龈血供，导致种植体周围炎和骨吸收。建议选用平直型或浅凹型穿龈设计。将基台和牙冠作为整体考虑，选择合理穿龈水平的基台，使基台和牙冠构成的整体穿龈轮廓过渡自然。</li><li>龈外展隙的设计。打开龈外展隙，恢复与邻牙协调的正常龈外展隙形态。</li><li>邻接设计。邻牙有倾斜或凸度太大的情况，因调磨邻牙，增大接触面积。邻牙有明显间隙时，种植修复体也可预留1mm间隙，以利清洁。</li><li>咬合设计。应当设计为轻咬合。“重咬轻接触，轻咬不接触”。尽量减小侧向力。保留适当的尖窝点隙沟形态。前伸侧方运动时无咬合。</li></ol><p>我发文章的三个地方，欢迎大家在朋友圈等地方分享，欢迎点“在看”。</p><p>我的个人博客地址：<a href="https://zwdnet.github.io/">https://zwdnet.github.io</a></p><p>博客的RSS订阅地址: <a href="https://zwdnet.github.io/atom.xml">https://zwdnet.github.io/atom.xml</a></p><p>我的知乎文章地址： <a href="https://www.zhihu.com/people/zhao-you-min/posts">https://www.zhihu.com/people/zhao-you-min/posts</a></p><p>我的微信个人订阅号：赵瑜敏的口腔医学学习园地</p><p><img src="https://zymblog-1258069789.cos.ap-chengdu.myqcloud.com/other/wx.jpg"></p>]]>
+    </content>
+    <id>https://zwdnet.github.io/2025/11/29/%E7%B2%BE%E5%87%86%E6%88%B4%E7%89%9903%E2%80%94%E2%80%94%E5%8D%95%E9%A2%97%E5%90%8E%E7%89%99%E4%BF%AE%E5%A4%8D%E4%BD%93%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/</id>
+    <link href="https://zwdnet.github.io/2025/11/29/%E7%B2%BE%E5%87%86%E6%88%B4%E7%89%9903%E2%80%94%E2%80%94%E5%8D%95%E9%A2%97%E5%90%8E%E7%89%99%E4%BF%AE%E5%A4%8D%E4%BD%93%E7%9A%84%E8%AE%BE%E8%AE%A1%E5%8E%9F%E5%88%99/"/>
+    <published>2025-11-29T01:33:07.000Z</published>
+    <summary>
+      <![CDATA[<p>满毅老师《口腔种植的精准戴牙技巧和并发症防治》笔记。</p>
+<h3 id="单颗后牙修复体的设计原则"><a href="#单颗后牙修复体的设计原则" class="headerlink" title="单颗后牙修复体的设计原则"></a>单颗后牙修复体的设计原则</h3]]>
+    </summary>
+    <title>精准戴牙03——单颗后牙修复体的设计原则</title>
+    <updated>2025-11-30T00:42:38.216Z</updated>
   </entry>
 </feed>
